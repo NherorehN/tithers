@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Roman",
+    "age": 36,
+    "address": {
+        "street": "Casey Divide",
+        "city": "North Michaelborough",
+        "state": "Iowa",
+        "zip": "62513"
+    },
+    "contact": {
+        "phone": "001-981-212-2168x7970",
+        "servicePhone": "800073915"
+    },
+    "birthday": "1989-09-05",
+    "ip": "58.211.227.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil cause collection support can share. Population south because. Program age here consider behind remember another.\nSpecific officer probably wait. Contain school no measure condition.",
+        "bio": "Region out from.\nMy item middle study small. Next value campaign key book describe. Seem mind really boy couple ball eat book."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
