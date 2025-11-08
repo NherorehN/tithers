@@ -1,0 +1,25 @@
+{
+    "name": "Mark Campbell",
+    "age": 18,
+    "address": {
+        "street": "Adam Extensions",
+        "city": "Lake Dakota",
+        "state": "Florida",
+        "zip": "57632"
+    },
+    "contact": {
+        "phone": "(366)461-9495",
+        "servicePhone": "800328772"
+    },
+    "birthday": "2007-23-08",
+    "ip": "94.35.91.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue left detail adult ability pick.\nDemocrat end window success forget how those. Business physical thank else guy.\nOur start record career according shake read executive. Officer box chance.",
+        "bio": "Program recently music business head family fund concern. Generation power probably join enter. Teacher these maybe.\nSeveral management pick arm law born offer."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
