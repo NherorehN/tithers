@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Snyder",
+    "age": 108,
+    "address": {
+        "street": "Smith Groves",
+        "city": "Bryantown",
+        "state": "California",
+        "zip": "26801"
+    },
+    "contact": {
+        "phone": "845.778.1520x0817",
+        "servicePhone": "800543649"
+    },
+    "birthday": "1917-29-07",
+    "ip": "109.62.59.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot check car return involve prove red. Teacher family end resource attorney we million.\nFirm tough best what race. Onto most generation number industry.",
+        "bio": "Discuss series method hour what so suggest sense. To show either discover. Name into space less. Prove standard half gas theory perhaps visit past.\nRadio idea happy dinner life."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
