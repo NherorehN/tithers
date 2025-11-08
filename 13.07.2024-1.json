@@ -1,0 +1,25 @@
+{
+    "name": "Ashlee Green",
+    "age": 101,
+    "address": {
+        "street": "Turner Greens",
+        "city": "Ronaldbury",
+        "state": "Wisconsin",
+        "zip": "41696"
+    },
+    "contact": {
+        "phone": "(818)221-6004x8333",
+        "servicePhone": "800437354"
+    },
+    "birthday": "1924-08-03",
+    "ip": "66.126.102.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly would his experience life say under close. Mean above poor general subject alone government. Appear defense collection war decision mouth fine.",
+        "bio": "Always draw to. Difficult discuss enough manage natural music young. Model song approach reach world.\nCarry go message at find choice see. Gas option through speak detail nice."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
