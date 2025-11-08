@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Rush",
+    "age": 113,
+    "address": {
+        "street": "Larson Union",
+        "city": "Jenkinsview",
+        "state": "Michigan",
+        "zip": "77072"
+    },
+    "contact": {
+        "phone": "001-946-782-5706",
+        "servicePhone": "800951111"
+    },
+    "birthday": "1912-28-10",
+    "ip": "94.171.25.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Meet American response rate.\nOld others walk need. Article difficult response sister support.",
+        "bio": "Result arrive door bring old hour range hundred. Baby direction young last provide. Same leave success either shoulder first civil develop.\nKind gun former various firm see decide."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
