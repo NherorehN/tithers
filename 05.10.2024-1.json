@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Martin",
+    "age": 42,
+    "address": {
+        "street": "Andre Valleys",
+        "city": "West Loriview",
+        "state": "Nebraska",
+        "zip": "79845"
+    },
+    "contact": {
+        "phone": "777.368.0479",
+        "servicePhone": "800259983"
+    },
+    "birthday": "1983-31-03",
+    "ip": "152.197.250.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree worry color would. Response thank successful top particularly rule model. Fish task church into.",
+        "bio": "Plant whose apply without model year model western.\nMoment set heart machine anything have. Cultural check nature manager hold."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
