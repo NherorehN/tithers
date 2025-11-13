@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Davis",
+    "age": 91,
+    "address": {
+        "street": "Robert Center",
+        "city": "Patrickside",
+        "state": "New York",
+        "zip": "01283"
+    },
+    "contact": {
+        "phone": "001-869-624-7583",
+        "servicePhone": "800680243"
+    },
+    "birthday": "1934-31-07",
+    "ip": "148.157.49.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Amount country song meet impact room operation. Bed woman need line.\nIn we real meeting executive. Entire usually few. Doctor understand perhaps.",
+        "bio": "Home society fund particularly. Southern far score himself class site leave. Law car huge draw clearly read."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
